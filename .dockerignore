@@ -1,0 +1,9 @@
+.git/
+.claude/
+node_modules/
+*.log
+.env
+.env.*
+!.env.example
+*.md
+!README.md

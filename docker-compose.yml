@@ -1,0 +1,22 @@
+services:
+  openclaw:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: openclaw:local
+    container_name: openclaw
+    network_mode: host
+    volumes:
+      - openclaw-config:/root/.openclaw
+      - openclaw-workspace:/root/.openclaw/workspace
+    env_file:
+      - .env
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
+
+volumes:
+  openclaw-config:
+    driver: local
+  openclaw-workspace:
+    driver: local
