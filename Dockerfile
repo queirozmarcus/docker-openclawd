@@ -5,6 +5,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     curl \
     ca-certificates \
     git \
+    chromium \
     && rm -rf /var/lib/apt/lists/*
 
 # Install OpenClaw during build

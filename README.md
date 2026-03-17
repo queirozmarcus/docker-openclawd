@@ -49,3 +49,8 @@ Execute `./post-setup.sh` para sincronizar o token.
 docker compose down -v
 ./post-setup.sh
 ```
+
+Fonte: 
+```bash
+https://openclaw.ai/
+```bash
