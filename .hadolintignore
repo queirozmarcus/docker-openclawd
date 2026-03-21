@@ -1,0 +1,11 @@
+# Hadolint Dockerfile linter ignore rules
+# Reference: https://github.com/hadolint/hadolint/wiki/Rules
+
+# DL3008: Pin versions in apt-get install (acceptable for slim base)
+DL3008
+
+# DL3009: Delete apt-get lists after install (we do rm -rf /var/lib/apt/lists/)
+# This rule can be too strict for multi-stage builds
+
+# DL4006: Set SHELL flag for RUN with shell directive
+# Acceptable for this simple wrapper

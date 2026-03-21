@@ -1,9 +1,44 @@
+# Version control
 .git/
+.gitignore
+.gitattributes
+
+# Claude Code
 .claude/
-node_modules/
-*.log
+
+# Documentation (included separately if needed)
+*.md
+!README.md
+
+# Environment & Secrets
 .env
 .env.*
 !.env.example
-*.md
-!README.md
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Logs & Temp
+*.log
+.tmp/
+debug/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+Dockerfile~
+
+# Development
+*.pem
+*.key
