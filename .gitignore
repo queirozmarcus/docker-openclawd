@@ -40,3 +40,6 @@ docker-compose.override.yml
 debug/
 *.pem
 *.key
+
+# OpenClaw config (generated at runtime, contains secrets)
+openclaw.json
